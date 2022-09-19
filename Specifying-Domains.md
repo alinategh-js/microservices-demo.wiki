@@ -1,0 +1,1 @@
+This is where we talk about what domains this project consists of, and how we can put these domains in separate bounded contexts.
