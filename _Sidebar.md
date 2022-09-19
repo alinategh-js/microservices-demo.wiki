@@ -4,3 +4,4 @@ Table of contents
 * Conceptual Overview
   * Application functionality
   * Defining Domains
+* Alternatives
