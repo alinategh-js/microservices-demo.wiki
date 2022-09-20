@@ -4,4 +4,5 @@ Table of contents
 * Conceptual Overview
   * [Project Description](https://github.com/alinategh-js/microservices-demo/wiki/Project-Description)
   * [Specifying Domains](https://github.com/alinategh-js/microservices-demo/wiki/Specifying-Domains)
-* Alternatives
+* Solution
+* Alternative Solutions
